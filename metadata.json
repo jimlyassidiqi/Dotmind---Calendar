@@ -1,0 +1,7 @@
+{
+  "name": "DotMind - Abstract Calendar",
+  "description": "A minimalist, dot-based reminder application that uses abstract visuals to track your schedule and provides AI-driven mood summaries for your days.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
